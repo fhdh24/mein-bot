@@ -43,14 +43,6 @@ async def clear(interaction: discord.Interaction):
     await interaction.response.defer(ephemeral=True)  # <-- zuerst, sonst Timeout
 
     guild = interaction.guild
-             
-        kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
-        await neu.send("Der Server wurde geleert @everyone :)")
-        await neu.send("Der Server wurde geleert @everyone :)")
-        await neu.send("Der Server wurde geleert @everyone :)")
-        await neu.send("Der Server wurde geleert @everyone :)")
-        await neu.send("Der Server wurde geleert @everyone :)")
 
         kategorie = await guild.create_category("Botizo is Here")
         neu = await guild.create_text_channel("Botizo.de", category=kategorie)
