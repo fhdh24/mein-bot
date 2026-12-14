@@ -39,7 +39,27 @@ class Confirm(discord.ui.View):
 
         kategorie = await guild.create_category("Botizo is Here")
         neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("allgemein", category=kategorie)
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("allgemein", category=kategorie)
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
+        await neu.send("Der Server wurde geleert.@evryone hehe")
 
         try:
             with open("icon.png", "rb") as f:
