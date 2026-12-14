@@ -36,6 +36,13 @@ class Confirm(discord.ui.View):
                 await role.delete(reason="/clear")
             except discord.HTTPException:
                 pass
+
+@bot.tree.command(name="clear", description="Löscht alle Kanäle und erstellt einen neuen")
+@discord.app_commands.checks.has_permissions(administrator=True)
+async def clear(interaction: discord.Interaction):
+    await interaction.response.defer(ephemeral=True)  # <-- zuerst, sonst Timeout
+
+    guild = interaction.guild
              
         kategorie = await guild.create_category("Botizo is Here")
         neu = await guild.create_text_channel("Botizo.de", category=kategorie)
