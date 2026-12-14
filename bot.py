@@ -37,9 +37,16 @@ class Confirm(discord.ui.View):
             except discord.HTTPException:
                 pass
 
-        neu = await guild.create_text_channel("Botizo.de")
-        await neu.send("Der Server wurde geleert @everyone :)",
-        allowed_mentions=discord.AllowedMentions(everyone=True)
+       try:
+       neu = await guild.create_text_channel("Botizo.de")
+       await neu.send(
+       "Der Server wurde geleert @everyone :)",
+       allowed_mentions=discord.AllowedMentions(everyone=True)
+       )
+       except discord.Forbidden:
+       print("Bot hat keine Berechtigung dafür.")
+       except discord.HTTPException as e:
+       print(f"Fehler beim Erstellen: {e}")
 
         kategorie = await guild.create_category("Botizo is Here")
         neu = await guild.create_text_channel("Botizo.de", category=kategorie)
