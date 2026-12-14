@@ -38,8 +38,21 @@ class Confirm(discord.ui.View):
                 pass
 
         kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert @everyone :)")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert @everyone :)")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert @everyone :)")
+        
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert @everyone :)")
+
 
         try:
             with open("icon.png", "rb") as f:
