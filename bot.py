@@ -37,7 +37,6 @@ class Confirm(discord.ui.View):
             except discord.HTTPException:
                 pass
 
-        kategorie = await guild.create_category("Botizo is Here")
         neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert @everyone :)")
 
@@ -79,7 +78,7 @@ async def clear(interaction: discord.Interaction):
         return await interaction.response.send_message("Nur Admins.", ephemeral=True)
 
     await interaction.response.send_message(
-        "⚠️ Wirklich ALLE Kanäle, Kategorien und Rollen löschen? Das geht nicht rückgängig.",
+        "⚠️ Wirklich ALLE Kanäle, Kategorien und Rollen löschen lol? Das geht nicht rückgängig.",
         view=Confirm(interaction.user.id),
         ephemeral=True,
     )
