@@ -25,7 +25,7 @@ class Confirm(discord.ui.View):
 
         for ch in list(guild.channels):
             try:
-                await ch.delete(reason="/clear <BETA>")
+                await ch.delete(reason="/clear")
             except discord.HTTPException:
                 pass
 
