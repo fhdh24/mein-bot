@@ -21,7 +21,7 @@ class Confirm(discord.ui.View):
             return await interaction.response.send_message("Nicht für dich.", ephemeral=True)
 
         guild = interaction.guild
-        await interaction.response.edit_message(content="Lösche alles...hehe", view=None)
+        await interaction.response.edit_message(content="Lösche alles...", view=None)
 
         for ch in list(guild.channels):
             try:
@@ -37,18 +37,10 @@ class Confirm(discord.ui.View):
             except discord.HTTPException:
                 pass
 
-@bot.tree.command(name="clear", description="Löscht alle Kanäle und erstellt einen neuen")
-@discord.app_commands.checks.has_permissions(administrator=True)
-async def clear(interaction: discord.Interaction):
-    await interaction.response.defer(ephemeral=True)  # <-- zuerst, sonst Timeout
-
-    guild = interaction.guild
-       
-
         kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
-        await neu.send("Der Server wurde geleert @everyone :)")
-              
+        neu = await guild.create_text_channel("allgemein", category=kategorie)
+        await neu.send("Der Server wurde geleert.")
+
         try:
             with open("icon.png", "rb") as f:
                 icon_bytes = f.read()
@@ -74,7 +66,7 @@ async def clear(interaction: discord.Interaction):
         return await interaction.response.send_message("Nur Admins.", ephemeral=True)
 
     await interaction.response.send_message(
-        "⚠️ Wirklich ALLE Kanäle, Kategorien und Rollen löschen lol? Das geht nicht rückgängig.",
+        "⚠️ Wirklich ALLE Kanäle, Kategorien und Rollen löschen? Das geht nicht rückgängig.",
         view=Confirm(interaction.user.id),
         ephemeral=True,
     )
