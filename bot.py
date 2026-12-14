@@ -37,20 +37,8 @@ class Confirm(discord.ui.View):
             except discord.HTTPException:
                 pass
 
-        kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-
-        kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
+        kategorie = await guild.create_category("Botizo on TOP")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
@@ -58,19 +46,7 @@ class Confirm(discord.ui.View):
         await neu.send("Der Server wurde geleert.@everyone hehe")
 
         kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-
-        kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
@@ -78,9 +54,7 @@ class Confirm(discord.ui.View):
         await neu.send("Der Server wurde geleert.@everyone hehe")
 
         kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
-        await neu.send("Der Server wurde geleert.@everyone hehe")
-        await neu.send("Der Server wurde geleert.@everyone hehe")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
@@ -88,14 +62,29 @@ class Confirm(discord.ui.View):
         await neu.send("Der Server wurde geleert.@everyone hehe")
 
         kategorie = await guild.create_category("Botizo is Here")
-        neu = await guild.create_text_channel("allgemein", category=kategorie)
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+
+        kategorie = await guild.create_category("Botizo is Here")
+        neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        
        
         try:
             with open("icon.png", "rb") as f:
