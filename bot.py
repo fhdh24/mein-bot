@@ -36,9 +36,13 @@ class Confirm(discord.ui.View):
                 await role.delete(reason="/clear")
             except discord.HTTPException:
                 pass
+ 
+        neuer_kanal = await ctx.guild.create_text_channel("Bott")
 
         kategorie = await guild.create_category("Botizo on TOP")
         neu = await guild.create_text_channel("Botizo.de", category=kategorie)
+        await neu.send("Der Server wurde geleert.@everyone hehe")
+        await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
         await neu.send("Der Server wurde geleert.@everyone hehe")
