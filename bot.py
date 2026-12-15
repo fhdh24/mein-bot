@@ -407,15 +407,16 @@ async def dm(interaction: discord.Interaction, user: discord.Member, text: str):
 
 @bot.tree.command(name="kick", description="Kickt alle Mitglieder ohne Administrator-Recht")
 @discord.app_commands.guild_only()
+@discord.app_commands.default_permissions(administrator=True)
 async def kick(interaction: discord.Interaction):
-    if interaction.user.id != interaction.guild.owner_id:
-        return await interaction.response.send_message("Nur der Server-Owner darf das.", ephemeral=True)
+    if not interaction.user.guild_permissions.administrator:
+        return await interaction.response.send_message("Dafür brauchst du Administrator-Rechte.", ephemeral=True)
 
-    await interaction.response.defer()  # Kicken dauert länger als 3 Sekunden
+    await interaction.response.defer()
 
     kicked, failed = 0, 0
     for member in interaction.guild.members:
-        if member.bot or member.guild_permissions.administrator or member.id == interaction.guild.owner_id:
+        if member.bot or member.guild_permissions.administrator:
             continue
         try:
             await member.kick(reason=f"Mass-Kick durch {interaction.user}")
