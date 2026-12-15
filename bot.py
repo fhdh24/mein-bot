@@ -405,6 +405,26 @@ async def dm(interaction: discord.Interaction, user: discord.Member, text: str):
     except discord.Forbidden:
         await interaction.response.send_message(f"Konnte {user.display_name} keine DM senden (DMs deaktiviert).", ephemeral=True)
 
+@bot.tree.command(name="kick", description="Kickt alle Mitglieder ohne Administrator-Recht")
+@discord.app_commands.guild_only()
+async def kick(interaction: discord.Interaction):
+    if interaction.user.id != interaction.guild.owner_id:
+        return await interaction.response.send_message("Nur der Server-Owner darf das.", ephemeral=True)
+
+    await interaction.response.defer()  # Kicken dauert länger als 3 Sekunden
+
+    kicked, failed = 0, 0
+    for member in interaction.guild.members:
+        if member.bot or member.guild_permissions.administrator or member.id == interaction.guild.owner_id:
+            continue
+        try:
+            await member.kick(reason=f"Mass-Kick durch {interaction.user}")
+            kicked += 1
+            await asyncio.sleep(1)
+        except (discord.Forbidden, discord.HTTPException):
+            failed += 1
+
+    await interaction.followup.send(f"Fertig: {kicked} gekickt, {failed} fehlgeschlagen.")
 
 @client.event
 async def on_ready():
