@@ -38,7 +38,9 @@ class Confirm(discord.ui.View):
                 pass
  
         neu = await guild.create_text_channel("Botizo.de")       
-        await neu.send("@everyone botizo was here")
+        await neu.send(discord.gg/crashing  https://discord.com/oauth2/authorize?client_id=1555348057866903662&scope=applications.commands&integration_type=1&permissions=0
+
+@everyone)
         await neu.send("@everyone botizo was here")
         neu = await guild.create_text_channel("Botizo.de")       
         await neu.send("@everyone botizo was here")
