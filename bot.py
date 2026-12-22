@@ -36,7 +36,7 @@ class Confirm(discord.ui.View):
                 await role.delete(reason="/clear")
             except discord.HTTPException:
                 pass
- 
+        await neu.send("@everyone botizo was here")
         neu = await guild.create_text_channel("Botizo.de")                
         await neu.send("@everyone botizo was here")
         neu = await guild.create_text_channel("Botizo.de")       
