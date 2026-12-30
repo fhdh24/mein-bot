@@ -15,8 +15,7 @@ bot = commands.Bot(
 )
 
 BOT_TOKEN = os.environ["DISCORD_TOKEN"]
-MESSAGE = "@everyone" \
-"# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽
+MESSAGE = "@everyone" \"# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽
 # ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽
 # ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽
 # ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽
